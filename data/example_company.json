@@ -1,0 +1,15 @@
+{
+  "name": "Example Precision Works",
+  "country": "DE",
+  "industry": "precision engineering",
+  "employees": 85,
+  "website": "https://example-precision.de",
+  "contact_route": "contact form, no direct email published",
+  "notes": "Job ad for a back-office administrator posted twice this year.",
+  "signals": {
+    "lead_lists_in_spreadsheet": true,
+    "contact_form_only": true,
+    "job_post_for_admin": true,
+    "no_crm": true
+  }
+}
